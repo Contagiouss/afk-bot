@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.host",
-    "port": 25565,
+    "ip": "FireSmpS-7.aternos.me",
+    "port": 45128,
     "version": "1.20.1",
     "try-creative": false
   },
